@@ -121,10 +121,10 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 |                                                    | 3. O Sistema zera o valor do saldo.              |
 |                                                    | 4. O sistema informa o saldo atual. Caso de Uso é encerrado. |
 
-**Defeito:**
-
-| Omissão                                            | O sistema não possuí pré-condição de que o usuário deve ter saldo maior que zero, e além disso não exibe um fluxo secundário caso não há saldo para troco. |
-| Nível de criticidade                               | Baixa                                           |
+| Defeito   | Descrição                                                                                                                                        |
+|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| Omissão   | O sistema não possuí pré-condição de que o usuário deve ter saldo maior que zero, e além disso não exibe um fluxo secundário caso não há saldo para troco. |
+| Nível de criticidade | Baixa                                       |
 
 ---
 
@@ -134,15 +134,16 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 *Inserir Imagem Aqui*
 
-**Defeito 1:**
+| Defeito 1  | Descrição                                                                                                         |
+|-----------|-------------------------------------------------------------------------------------------------------------------|
+| Omissão   | O sistema não informa a função setSaldo para trocar o valor do saldo disponível.                                  |
+| Nível de criticidade | Média                                             |
 
-| Omissão                                            | O sistema não informa a função setSaldo para trocar o valor do saldo disponível. |
-| Nível de criticidade                               | Média                                           |
 
-**Defeito 2:**
-
-| Fato incorreto                                     | PapelMoeda deve ser uma classe que faz agregação com TicketMachine, sendo que o saldo do sistema é controlado por essa classe. |
-| Nível de criticidade                               | Alta                                            |
+| Defeito 2       | Descrição                                                                                                         |
+|----------------|-------------------------------------------------------------------------------------------------------------------|
+| Fato incorreto | PapelMoeda deve ser uma classe que faz agregação com TicketMachine, sendo que o saldo do sistema é controlado por essa classe. |
+| Nível de criticidade | Alta   
 
 ---
 
@@ -156,10 +157,10 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 *Inserir Imagem Aqui*
 
-**Defeito:**
-
-| Fato incorreto                                     | Sistema TicketMachine não verifica se a nota é valida antes de adicionar o saldo. |
-| Nível de criticidade                               | Alta                                            |
+| Defeito        | Descrição                                                                                  |
+|----------------|--------------------------------------------------------------------------------------------|
+| Fato incorreto | Sistema TicketMachine não verifica se a nota é valida antes de adicionar o saldo.           |
+| Nível de criticidade | Alta                                                                                  |
 
 ---
 
@@ -167,10 +168,11 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 *Inserir Imagem Aqui*
 
-**Defeito:**
 
-| Fato incorreto                                     | Sistema TicketMachine não verifica se há saldo antes de imprimir bilhete. |
-| Nível de criticidade                               | Alta                                            |
+| Defeito        | Descrição                                                                                   |
+|----------------|---------------------------------------------------------------------------------------------|
+| Fato incorreto | Sistema TicketMachine não verifica se há saldo antes de imprimir bilhete.                    |
+| Nível de criticidade | Alta                                                                                   |
 
 ---
 
@@ -178,7 +180,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 *Inserir Imagem Aqui*
 
-**Defeito:**
-
-| Fato incorreto                                     | Sistema TicketMachine não verifica se há saldo antes de devolver o troco. |
-| Nível de criticidade                               | Alta                                            |
+| Defeito        | Descrição                                                                                   |
+|----------------|---------------------------------------------------------------------------------------------|
+| Fato incorreto | Sistema TicketMachine não verifica se há saldo antes de devolver o troco.                   |
+| Nível de criticidade | Alta                                                                                   |
