@@ -26,7 +26,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 1.2 Diagrama dos Casos de Uso
 
-*Inserir Imagem Aqui*
+<img width="267" alt="Screenshot 2024-10-09 at 20 32 33" src="https://github.com/user-attachments/assets/451e96b5-7451-4cb4-9dea-2cf5a1ee7f8e">
 
 ---
 
@@ -132,7 +132,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 2.1 Diagrama de Classes Principal
 
-*Inserir Imagem Aqui*
+<img width="558" alt="Screenshot 2024-10-09 at 20 33 21" src="https://github.com/user-attachments/assets/34de0365-7f5d-4fa6-9997-7e168ce4ba05">
 
 | Defeito 1  | Descrição                                                                                                         |
 |-----------|-------------------------------------------------------------------------------------------------------------------|
@@ -149,13 +149,13 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 2.2 Diagrama de Classes de Interação
 
-*Inserir Imagem Aqui*
+<img width="407" alt="Screenshot 2024-10-09 at 20 33 37" src="https://github.com/user-attachments/assets/a527a80b-bb52-4db4-bd38-f65ee095509b">
 
 ---
 
 ### 2.3 Diagrama de Sequência – Inserir dinheiro
 
-*Inserir Imagem Aqui*
+<img width="441" alt="Screenshot 2024-10-09 at 20 34 11" src="https://github.com/user-attachments/assets/e3d2019b-6239-4ac5-ba83-1f47ebf83192">
 
 | Defeito        | Descrição                                                                                  |
 |----------------|--------------------------------------------------------------------------------------------|
@@ -166,7 +166,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 2.4 Diagrama de Sequência – Solicitar bilhete
 
-*Inserir Imagem Aqui*
+<img width="439" alt="Screenshot 2024-10-09 at 20 34 28" src="https://github.com/user-attachments/assets/e8033149-890a-4916-b300-7e393586d655">
 
 
 | Defeito        | Descrição                                                                                   |
@@ -178,7 +178,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 2.5 Diagrama de Sequência – Solicitar troco
 
-*Inserir Imagem Aqui*
+<img width="566" alt="Screenshot 2024-10-09 at 20 34 41" src="https://github.com/user-attachments/assets/4f918632-78a8-4a50-8b32-eeb8cf1cbf7f">
 
 | Defeito        | Descrição                                                                                   |
 |----------------|---------------------------------------------------------------------------------------------|
